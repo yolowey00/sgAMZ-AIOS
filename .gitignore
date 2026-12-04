@@ -1,0 +1,17 @@
+# Secrets and credentials — never commit
+*.env
+.env.*
+.mcp.json
+credentials*.json
+*secret*
+*.pem
+*.key
+id_rsa*
+
+# Large originals — keep locally, not in the repo
+*.tif
+*.psd
+samples/originals/
+
+# Local state
+.DS_Store
